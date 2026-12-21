@@ -8,6 +8,17 @@ public class Main {
         iphone.pausar();
         iphone.exbirPagina("https://linkedin.com/daryoti"); // podem visitar.
 
+        Walkman walkman = new Walkman();
+
+        tocarMusica(iphone);
+        tocarMusica(walkman);
+
+    }
+
+    // Substituibilidade
+    static void tocarMusica(ReprodutorMusical dispositivo) {
+        dispositivo.selecionarMusica("Hoje à noite - Calcinha Preta");
+        dispositivo.tocar();
     }
 
 }
