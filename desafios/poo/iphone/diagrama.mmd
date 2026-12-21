@@ -1,0 +1,25 @@
+classDiagram
+    class iPhone {
+    }
+    
+    class ReprodutorMusical {
+        +tocar()
+        +pausar()
+        +selecionarMusica(String exemplo)
+    }
+
+    class AparelhoTelefonico {
+        +atender()
+        +ligar(String exemplo)
+        +iniciarCorreioVoz()
+    }
+
+    class NavegadorInternet {
+        +adicionarNovaAba()
+        +exbirPagina(String url)
+        +atualizarPagina()
+    }
+
+    iPhone --> ReprodutorMusical
+    iPhone --> AparelhoTelefonico
+    iPhone --> NavegadorInternet
