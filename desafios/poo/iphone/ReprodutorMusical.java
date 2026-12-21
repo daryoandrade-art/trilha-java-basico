@@ -3,6 +3,6 @@ public interface ReprodutorMusical {
 
     void pausar();
 
-    void selecionarMusica();
+    void selecionarMusica(String musica);
 
 }
